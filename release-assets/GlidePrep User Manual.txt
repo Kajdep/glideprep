@@ -1,0 +1,22 @@
+GlidePrep User Manual
+
+GlidePrep cleans dead edges from a source clip and reframes it for platform-ready delivery.
+
+How to use:
+1. Click Select Video and choose your source clip.
+2. Let GlidePrep analyze black frames and frozen sections at the start or end.
+3. Choose which suggested trims to apply and add any extra trim in/out.
+4. Pick a target canvas, frame mode, and anchor.
+5. Click Select Save Destination and choose where to write the MP4.
+6. Click Generate GlidePrep.
+
+What GlidePrep does:
+- Detects black heads and frozen tails
+- Applies optional automatic cleanup trims
+- Reframes clips for vertical, square, landscape, or 4:5 delivery
+- Exports a cleaned local MP4
+
+Notes:
+- FFmpeg is bundled with this release.
+- All processing happens locally on your PC.
+- Audio is preserved when the source clip includes it.

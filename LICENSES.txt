@@ -1,0 +1,17 @@
+GlidePrep
+Copyright © 2026 Natfla Ltd
+
+Third-party software included in this distribution:
+
+1. FFmpeg
+   Website: https://ffmpeg.org/
+   License: See FFMPEG-LICENSE.txt in the release folder.
+   Usage: GlidePrep bundles FFmpeg for local media processing.
+
+2. CustomTkinter
+   Website: https://github.com/TomSchimansky/CustomTkinter
+   License: MIT License
+
+Notes:
+- GlidePrep processes media locally and does not require cloud services for core functionality.
+- If you redistribute this software, review the bundled third-party license terms first.
