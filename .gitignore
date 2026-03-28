@@ -16,6 +16,7 @@ dist/
 release/
 output/
 ffmpeg/
+.git.backup-*/
 
 *.appx
 *.appxbundle
